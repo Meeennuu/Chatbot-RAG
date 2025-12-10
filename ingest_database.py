@@ -1,4 +1,5 @@
 # ingest_database.py
+# Reads PDFs → splits into chunks → converts to embeddings → saves FAISS index.
 
 import os
 from dotenv import load_dotenv
