@@ -1,4 +1,5 @@
-# chatbot.py
+#chatbot.py
+#User types a question → retrieve top chunks → build a prompt with “Knowledge” → send to Hugging Face model → show answer in Gradio UI.
 
 import os
 from dotenv import load_dotenv
